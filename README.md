@@ -28,7 +28,7 @@ I'm studying for a **Level 3 Certificate in Cyber Security Practices** and build
 
 | Project | Description | Status |
 |---|---|---|
-| [Phishing Awareness Pack](link) | Annotated examples, a one-page guide and a quiz for non-technical staff | 🚧 In progress |
+| [Phishing Awareness Pack](https://github.com/alessiolombino/phishing-awareness-pack) | Annotated examples, a one-page guide and a quiz for non-technical staff | 🚧 In progress |
 
 *All projects use fictional organisations and no real data.*
 
